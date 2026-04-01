@@ -1,0 +1,20 @@
+# Secrets and credentials
+.env
+*.session
+tg_access/
+credentials/
+secrets/
+
+# System files
+.DS_Store
+__pycache__/
+*.pyc
+
+# Video files (too large for git)
+*.mp4
+*.avi
+*.mov
+
+# IDE
+.vscode/
+.idea/
